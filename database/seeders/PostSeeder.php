@@ -18,6 +18,7 @@ class PostSeeder extends Seeder
 
         $posts = [
             [
+                
                 'title' => 'Getting Started with Laravel',
                 'slug' => 'getting-started-with-laravel',
                 'excerpt' => 'Learn the basics of Laravel framework',
