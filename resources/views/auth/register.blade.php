@@ -9,6 +9,13 @@
             <x-input-error :messages="$errors->get('name')" class="mt-2" />
         </div>
 
+        <!-- user Name -->
+        <div>
+            <x-input-label for="user_name" :value="__('Username')" />
+            <x-text-input id="user_name" class="block mt-1 w-full" type="text" name="user_name" :value="old('user_name')" required autofocus autocomplete="name" />
+            <x-input-error :messages="$errors->get('user_name')" class="mt-2" />
+        </div>
+
         <!-- Email Address -->
         <div class="mt-4">
             <x-input-label for="email" :value="__('Email')" />
@@ -17,24 +24,24 @@
         </div>
 <!-- Email Address -->
         <div class="mt-4">
-    <x-input-label for="role" :value="__('Role')" />
+    <x-input-label for="user_type" :value="__('User Type')" />
 
-    <select id="role"
-            name="role"
+    <select id="user_type"
+            name="user_type"
             required
             class="block mt-1 w-full rounded-md border-gray-300 dark:border-gray-700
                    dark:bg-gray-900 dark:text-gray-300 focus:border-indigo-500
                    focus:ring-indigo-500 shadow-sm">
-        <option value="">-- Select Role --</option>
-        <option value="employeer" {{ old('role') == 'employeer' ? 'selected' : '' }}>
+        <option value="">-- Select user Type --</option>
+        <option value="employeer" {{ old('user_type') == 'employeer' ? 'selected' : '' }}>
             Employeer
         </option>
-        <option value="candidate" {{ old('role') == 'candidate' ? 'selected' : '' }}>
-            Candidate
+        <option value="employee" {{ old('user_type') == 'employee' ? 'selected' : '' }}>
+            Employee
         </option>
     </select>
 
-    <x-input-error :messages="$errors->get('role')" class="mt-2" />
+    <x-input-error :messages="$errors->get('user_type')" class="mt-2" />
 </div>
 
         <!-- Password -->
